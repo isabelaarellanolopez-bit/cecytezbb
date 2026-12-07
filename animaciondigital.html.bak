@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <title>animacion</title>
+    <link type="text/css" rel="stylesheet" href="Estilos.css">
+  </head>
+  <body>
+    <div id="Contenedor">
+      <div id="Encabezado">
+        <div id="Menu" style="text-align: center;">
+          <ul id="lista_menu" style="text-align: center;">
+          </ul>
+          <h4 style=" text-align: center;" id="P"><a href="index.html">Bienvenida</a><span
+
+              style="color: #993399;"><span>&nbsp;&nbsp;&nbsp;
+                &nbsp;&nbsp;&nbsp; <a href="animaciondigital.html">Animación</a>&nbsp;&nbsp;&nbsp;
+                &nbsp;&nbsp;&nbsp; <a href="mantenimientoautomotriz.html">Automotriz</a>&nbsp;&nbsp;&nbsp;
+                &nbsp;&nbsp;&nbsp; <a href="alimentos.html">Alimentos</a>&nbsp;&nbsp;&nbsp;
+                &nbsp;&nbsp;&nbsp; <a href="ventas.html">Ventas</a>&nbsp;&nbsp;&nbsp;
+                &nbsp;&nbsp;&nbsp; <a href="contacto.html">Contacto</a></span></span><span
+
+              style="color: #993399;"><span></span></span><span style="color: #993399;"><span
+
+                style="font-family: &quot;Bodoni Bd BT&quot;;"></span></span></h4>
+          <ul id="lista_menu" style="text-align: center;">
+          </ul>
+        </div>
+      </div>
+      <div id="Contenido">
+        <h1 class="x1yc453h xngnso2 x7amdea x1i21sxh xhacrq1 x1iykcro x1mshyef x1fie51u xgyxj25 x1xobyvs x1fv8qjw xdj266r x1alsn5q x1pjt2rx x160d6zm xqsupf2 xrxpjvj"
+
+          dir="ltr" style="text-align: center;">Animación Digital</h1>
+        <p class="x1yc453h xma8rkl xgoqxah xutxfr x1fie51u xgyxj25 x1xobyvs x1elgs31 x1fv8qjw xcy5tzr x1ht4adc xnvauns x1c2l018 x14l7nz5 xuw7688 x1pjt2rx x160d6zm xrxpjvj"
+
+          dir="ltr">La carrera técnica en <strong class="x7amdea">Animación
+            Digital</strong> está dirigida a estudiantes interesados en la
+          creación de contenidos visuales y audiovisuales mediante el empleo de
+          herramientas tecnológicas y procesos de producción digital. Esta
+          formación integra conocimientos de diseño, comunicación, tecnología y
+          creatividad, con el propósito de desarrollar competencias que permitan
+          transformar ideas en productos gráficos, audiovisuales, animados e
+          interactivos.</p>
+        <p class="x1yc453h xma8rkl xgoqxah xutxfr x1fie51u xgyxj25 x1xobyvs x1elgs31 x1fv8qjw xcy5tzr x1ht4adc xnvauns x1c2l018 x14l7nz5 xuw7688 x1pjt2rx x160d6zm xrxpjvj"
+
+          dir="ltr">A lo largo de la carrera, el estudiante tendrá la
+          oportunidad de aproximarse a diferentes áreas de la producción
+          digital, entre ellas la fotografía, el tratamiento de imágenes, la
+          producción y edición de audio y video, el diseño gráfico, el modelado
+          tridimensional, la animación 2D y 3D, así como la creación de
+          contenidos destinados a medios digitales, comercio electrónico y
+          entornos virtuales.</p>
+        <p class="x1yc453h xma8rkl xgoqxah xutxfr x1fie51u xgyxj25 x1xobyvs x1elgs31 x1fv8qjw xcy5tzr x1ht4adc xnvauns x1c2l018 x14l7nz5 xuw7688 x1pjt2rx x160d6zm xrxpjvj"
+
+          dir="ltr">La formación contempla tanto los fundamentos conceptuales
+          como la aplicación práctica de herramientas y metodologías propias del
+          ámbito de la animación digital. De esta manera, se busca que el
+          estudiante desarrolle la capacidad de planificar, diseñar y producir
+          proyectos digitales con una finalidad comunicativa, artística,
+          comercial o interactiva, atendiendo a criterios técnicos y creativos.</p>
+        <h2 class="x1yc453h x1603h9y x1gtpwm6 x7amdea x1i21sxh xladpa3 x1iykcro xma8rkl x1fie51u xgyxj25 x1xobyvs x1fv8qjw x1a024ua x14l7nz5 x1pjt2rx x160d6zm xrxpjvj"
+
+          dir="ltr">Objetivo de la Carrera</h2>
+        <p class="x1yc453h xma8rkl xgoqxah xutxfr x1fie51u xgyxj25 x1xobyvs x1elgs31 x1fv8qjw xcy5tzr x1ht4adc xnvauns x1c2l018 x14l7nz5 xuw7688 x1pjt2rx x160d6zm xrxpjvj"
+
+          dir="ltr">Formar técnicos en <strong class="x7amdea">Animación
+            Digital</strong> capaces de diseñar, desarrollar, producir y aplicar
+          contenidos visuales, audiovisuales, animados e interactivos mediante
+          el uso pertinente de herramientas tecnológicas, software especializado
+          y procesos de trabajo orientados a la producción digital.</p>
+        <p class="x1yc453h xma8rkl xgoqxah xutxfr x1fie51u xgyxj25 x1xobyvs x1elgs31 x1fv8qjw xcy5tzr x1ht4adc xnvauns x1c2l018 x14l7nz5 xuw7688 x1pjt2rx x160d6zm xrxpjvj"
+
+          dir="ltr">La carrera tiene como propósito favorecer el desarrollo de
+          competencias profesionales que permitan al estudiante participar en
+          proyectos relacionados con la generación y edición de fotografías,
+          secuencias de audio y video digital, diseño gráfico y digital en dos y
+          tres dimensiones, producción de animaciones 2D y 3D, creación de
+          contenidos para plataformas de comercio digital y desarrollo de
+          recursos audiovisuales destinados a mundos virtuales y otros entornos
+          interactivos.</p>
+        <p class="x1yc453h xma8rkl xgoqxah xutxfr x1fie51u xgyxj25 x1xobyvs x1elgs31 x1fv8qjw xcy5tzr x1ht4adc xnvauns x1c2l018 x14l7nz5 xuw7688 x1pjt2rx x160d6zm xrxpjvj"
+
+          dir="ltr">Asimismo, se busca fortalecer habilidades de planeación,
+          organización, creatividad, análisis y resolución de problemas,
+          necesarias para desarrollar proyectos digitales de manera estructurada
+          y responsable. La formación técnica pretende proporcionar al
+          estudiante herramientas que faciliten su incorporación al sector
+          productivo y, al mismo tiempo, establecer bases sólidas para la
+          continuidad de sus estudios en instituciones de educación superior
+          relacionadas con el diseño, la comunicación, las tecnologías
+          digitales, la producción audiovisual, la animación y áreas afines.</p>
+        <h2 class="x1yc453h x1603h9y x1gtpwm6 x7amdea x1i21sxh xladpa3 x1iykcro xma8rkl x1fie51u xgyxj25 x1xobyvs x1fv8qjw x1a024ua x14l7nz5 x1pjt2rx x160d6zm xrxpjvj"
+
+          dir="ltr">Perfil de Ingreso</h2>
+        <p class="x1yc453h xma8rkl xgoqxah xutxfr x1fie51u xgyxj25 x1xobyvs x1elgs31 x1fv8qjw xcy5tzr x1ht4adc xnvauns x1c2l018 x14l7nz5 xuw7688 x1pjt2rx x160d6zm xrxpjvj"
+
+          dir="ltr">El aspirante a la carrera técnica en <strong class="x7amdea">Animación
+            Digital</strong> deberá mostrar interés por las áreas relacionadas
+          con la creación y comunicación de contenidos visuales y digitales. Se
+          considera favorable que posea inquietud por el dibujo, la fotografía,
+          el video, el audio, el diseño gráfico, la tecnología y el uso de
+          herramientas digitales aplicadas a procesos creativos.</p>
+        <p class="x1yc453h xma8rkl xgoqxah xutxfr x1fie51u xgyxj25 x1xobyvs x1elgs31 x1fv8qjw xcy5tzr x1ht4adc xnvauns x1c2l018 x14l7nz5 xuw7688 x1pjt2rx x160d6zm xrxpjvj"
+
+          dir="ltr">Es recomendable que el estudiante manifieste disposición
+          para aprender y utilizar software especializado, así como para
+          participar activamente en proyectos de carácter práctico. De igual
+          manera, deberá mostrar interés por desarrollar propuestas visuales y
+          audiovisuales, experimentar con diferentes recursos tecnológicos y
+          comprender los procesos necesarios para transformar una idea en un
+          producto digital.</p>
+        <p class="x1yc453h xma8rkl xgoqxah xutxfr x1fie51u xgyxj25 x1xobyvs x1elgs31 x1fv8qjw xcy5tzr x1ht4adc xnvauns x1c2l018 x14l7nz5 xuw7688 x1pjt2rx x160d6zm xrxpjvj"
+
+          dir="ltr">Entre las características deseables se encuentran las
+          siguientes:</p>
+        <ul class="xonam98 x1epdd7z xemmon1 xn020vs xfl32do xluzp7q x1yc453h x38giro xat24cr x1xobyvs x1fv8qjw xdj266r xrxpjvj x1bxe5rh">
+          <li class="x1datfip xp5n6w9 x2xbuc6">
+            <p class="x1yc453h xma8rkl xgoqxah xutxfr x1fie51u xgyxj25 x1xobyvs x1elgs31 x1fv8qjw xcy5tzr x1ht4adc xnvauns x1c2l018 x14l7nz5 xuw7688 x1pjt2rx x160d6zm xrxpjvj"
+
+              dir="ltr">Capacidad de observación y atención a los detalles.</p>
+          </li>
+          <li class="x1datfip xp5n6w9 x2xbuc6">
+            <p class="x1yc453h xma8rkl xgoqxah xutxfr x1fie51u xgyxj25 x1xobyvs x1elgs31 x1fv8qjw xcy5tzr x1ht4adc xnvauns x1c2l018 x14l7nz5 xuw7688 x1pjt2rx x160d6zm xrxpjvj"
+
+              dir="ltr">Interés por las manifestaciones gráficas, audiovisuales
+              y digitales.</p>
+          </li>
+          <li class="x1datfip xp5n6w9 x2xbuc6">
+            <p class="x1yc453h xma8rkl xgoqxah xutxfr x1fie51u xgyxj25 x1xobyvs x1elgs31 x1fv8qjw xcy5tzr x1ht4adc xnvauns x1c2l018 x14l7nz5 xuw7688 x1pjt2rx x160d6zm xrxpjvj"
+
+              dir="ltr">Creatividad y disposición para desarrollar propuestas
+              originales.</p>
+          </li>
+          <li class="x1datfip xp5n6w9 x2xbuc6">
+            <p class="x1yc453h xma8rkl xgoqxah xutxfr x1fie51u xgyxj25 x1xobyvs x1elgs31 x1fv8qjw xcy5tzr x1ht4adc xnvauns x1c2l018 x14l7nz5 xuw7688 x1pjt2rx x160d6zm xrxpjvj"
+
+              dir="ltr">Pensamiento lógico y capacidad para identificar y
+              resolver problemas.</p>
+          </li>
+          <li class="x1datfip xp5n6w9 x2xbuc6">
+            <p class="x1yc453h xma8rkl xgoqxah xutxfr x1fie51u xgyxj25 x1xobyvs x1elgs31 x1fv8qjw xcy5tzr x1ht4adc xnvauns x1c2l018 x14l7nz5 xuw7688 x1pjt2rx x160d6zm xrxpjvj"
+
+              dir="ltr">Interés por el aprendizaje y la incorporación de nuevas
+              herramientas tecnológicas.</p>
+          </li>
+          <li class="x1datfip xp5n6w9 x2xbuc6">
+            <p class="x1yc453h xma8rkl xgoqxah xutxfr x1fie51u xgyxj25 x1xobyvs x1elgs31 x1fv8qjw xcy5tzr x1ht4adc xnvauns x1c2l018 x14l7nz5 xuw7688 x1pjt2rx x160d6zm xrxpjvj"
+
+              dir="ltr">Habilidades básicas de comunicación oral y escrita.</p>
+          </li>
+          <li class="x1datfip xp5n6w9 x2xbuc6">
+            <p class="x1yc453h xma8rkl xgoqxah xutxfr x1fie51u xgyxj25 x1xobyvs x1elgs31 x1fv8qjw xcy5tzr x1ht4adc xnvauns x1c2l018 x14l7nz5 xuw7688 x1pjt2rx x160d6zm xrxpjvj"
+
+              dir="ltr">Disposición para trabajar de manera individual y
+              colaborativa.</p>
+          </li>
+          <li class="x1datfip xp5n6w9 x2xbuc6">
+            <p class="x1yc453h xma8rkl xgoqxah xutxfr x1fie51u xgyxj25 x1xobyvs x1elgs31 x1fv8qjw xcy5tzr x1ht4adc xnvauns x1c2l018 x14l7nz5 xuw7688 x1pjt2rx x160d6zm xrxpjvj"
+
+              dir="ltr">Responsabilidad en el cumplimiento de actividades y
+              proyectos.</p>
+          </li>
+          <li class="x1datfip xp5n6w9 x2xbuc6">
+            <p class="x1yc453h xma8rkl xgoqxah xutxfr x1fie51u xgyxj25 x1xobyvs x1elgs31 x1fv8qjw xcy5tzr x1ht4adc xnvauns x1c2l018 x14l7nz5 xuw7688 x1pjt2rx x160d6zm xrxpjvj"
+
+              dir="ltr">Apertura para recibir, analizar y aplicar
+              retroalimentación.</p>
+          </li>
+          <li class="x1datfip xp5n6w9 x2xbuc6">
+            <p class="x1yc453h xma8rkl xgoqxah xutxfr x1fie51u xgyxj25 x1xobyvs x1elgs31 x1fv8qjw xcy5tzr x1ht4adc xnvauns x1c2l018 x14l7nz5 xuw7688 x1pjt2rx x160d6zm xrxpjvj"
+
+              dir="ltr">Iniciativa para investigar y adquirir nuevos
+              conocimientos.</p>
+          </li>
+          <li class="x1datfip xp5n6w9 x2xbuc6">
+            <p class="x1yc453h xma8rkl xgoqxah xutxfr x1fie51u xgyxj25 x1xobyvs x1elgs31 x1fv8qjw xcy5tzr x1ht4adc xnvauns x1c2l018 x14l7nz5 xuw7688 x1pjt2rx x160d6zm xrxpjvj"
+
+              dir="ltr">Disposición para desarrollar proyectos que integren
+              aspectos técnicos y creativos.</p>
+          </li>
+        </ul>
+        <p class="x1yc453h xma8rkl xgoqxah xutxfr x1fie51u xgyxj25 x1xobyvs x1elgs31 x1fv8qjw xcy5tzr x1ht4adc xnvauns x1c2l018 x14l7nz5 xuw7688 x1pjt2rx x160d6zm xrxpjvj"
+
+          dir="ltr">El perfil de ingreso no se limita al dominio previo de
+          programas especializados, ya que uno de los propósitos de la formación
+          es proporcionar progresivamente los conocimientos y habilidades
+          necesarios para su utilización. Lo fundamental es contar con interés
+          por aprender, disposición para la práctica y una actitud responsable
+          ante los procesos de formación.</p>
+        <h2 class="x1yc453h x1603h9y x1gtpwm6 x7amdea x1i21sxh xladpa3 x1iykcro xma8rkl x1fie51u xgyxj25 x1xobyvs x1fv8qjw x1a024ua x14l7nz5 x1pjt2rx x160d6zm xrxpjvj"
+
+          dir="ltr">Formación Profesional</h2>
+        <p class="x1yc453h xma8rkl xgoqxah xutxfr x1fie51u xgyxj25 x1xobyvs x1elgs31 x1fv8qjw xcy5tzr x1ht4adc xnvauns x1c2l018 x14l7nz5 xuw7688 x1pjt2rx x160d6zm xrxpjvj"
+
+          dir="ltr">Durante su preparación, el estudiante desarrollará
+          conocimientos y habilidades orientados a la producción de contenidos
+          digitales, integrando aspectos técnicos, creativos y comunicativos. La
+          formación permitirá comprender las diferentes etapas que intervienen
+          en la elaboración de un proyecto, desde la conceptualización y
+          planeación inicial hasta su producción, edición y presentación final.</p>
+        <p class="x1yc453h xma8rkl xgoqxah xutxfr x1fie51u xgyxj25 x1xobyvs x1elgs31 x1fv8qjw xcy5tzr x1ht4adc xnvauns x1c2l018 x14l7nz5 xuw7688 x1pjt2rx x160d6zm xrxpjvj"
+
+          dir="ltr">El aprendizaje de herramientas de diseño, edición, modelado
+          y animación permitirá al estudiante desarrollar productos digitales
+          con diferentes niveles de complejidad, considerando las
+          características del medio, los objetivos de comunicación y las
+          necesidades específicas de cada proyecto.</p>
+        <p class="x1yc453h xma8rkl xgoqxah xutxfr x1fie51u xgyxj25 x1xobyvs x1elgs31 x1fv8qjw xcy5tzr x1ht4adc xnvauns x1c2l018 x14l7nz5 xuw7688 x1pjt2rx x160d6zm xrxpjvj"
+
+          dir="ltr">La carrera también favorece el desarrollo de una visión
+          profesional basada en la responsabilidad, la organización y el trabajo
+          colaborativo. Estas competencias resultan relevantes para participar
+          en proyectos interdisciplinarios y para responder a las necesidades de
+          un entorno tecnológico en constante transformación.</p>
+        <p class="x1yc453h xma8rkl xgoqxah xutxfr x1fie51u xgyxj25 x1xobyvs x1elgs31 x1fv8qjw xcy5tzr x1ht4adc xnvauns x1c2l018 x14l7nz5 xuw7688 x1pjt2rx x160d6zm xrxpjvj"
+
+          dir="ltr">Al concluir su formación, el egresado contará con
+          conocimientos técnicos y competencias que podrán ser aplicados en
+          diversos ámbitos relacionados con la producción de contenidos
+          digitales, la comunicación visual, la animación, el diseño, los medios
+          audiovisuales, el comercio digital y los entornos virtuales. Asimismo,
+          dispondrá de bases para continuar su preparación académica en el nivel
+          superior y ampliar sus posibilidades de desarrollo profesional.</p>
+      </div>
+      <div id="Pie">Isabela Arellano López<br>
+        CECyTEZ plantel Lazaro Cardenas<br>
+        Animación Digital </div>
+    </div>
+  </body>
+</html>

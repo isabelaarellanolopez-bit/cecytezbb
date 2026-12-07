@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <title>Bienvenida</title>
+    <link type="text/css" rel="stylesheet" href="Estilos.css">
+  </head>
+  <body>
+    <div id="Contenedor">
+      <div id="Encabezado">
+        <div id="Menu" style="text-align: center;">
+          <ul id="lista_menu" style="text-align: center;">
+          </ul>
+          <h4 style=" text-align: center;" id="P"><a href="index.html">Bienvenida</a><span
+
+              style="color: #993399;"><span>&nbsp;&nbsp;&nbsp;
+                &nbsp;&nbsp;&nbsp; <a href="animaciondigital.html">Animación</a>&nbsp;&nbsp;&nbsp;
+                &nbsp;&nbsp;&nbsp; <a href="mantenimientoautomotriz.html">Automotriz</a>&nbsp;&nbsp;&nbsp;
+                &nbsp;&nbsp;&nbsp; <a href="alimentos.html">Alimentos</a>&nbsp;&nbsp;&nbsp;
+                &nbsp;&nbsp;&nbsp; <a href="ventas.html">Ventas</a>&nbsp;&nbsp;&nbsp;
+                &nbsp;&nbsp;&nbsp; <a href="contacto.html">Contacto</a></span></span><span
+
+              style="color: #993399;"><span></span></span><span style="color: #993399;"><span
+
+                style="font-family: &quot;Bodoni Bd BT&quot;;"></span></span></h4>
+          <ul id="lista_menu" style="text-align: center;">
+          </ul>
+        </div>
+      </div>
+      <div id="Contenido">
+        <h1>BIENVENIDOS</h1>
+        <p>En este espacio web encontrarán información de interés sobre nuestra
+          institución, oferta educativa, actividades académicas, servicios
+          escolares, avisos y otros recursos que contribuirán a facilitar su
+          incorporación y permanencia en el plantel. </p>
+        <p>Iniciar una nueva etapa educativa representa una oportunidad para
+          adquirir conocimientos, desarrollar capacidades y construir proyectos
+          personales y profesionales. Les invitamos a asumir este proceso con
+          responsabilidad, compromiso y disposición para aprender.</p>
+       <!-- ESPACIO DE IMAGEN POR SUSTITUCIÓN (HOVER) -->
+        <div style="display: flex; justify-content: center; margin: 25px 0;">
+          <div class="contenedor-imagen-hover">
+            <!-- 1. Imagen principal (la que se ve por defecto) -->
+            <img class="img-principal" src="IMAGEN22.png" alt="Proceso de Alimentos 1">
+            <!-- 2. Imagen secundaria (la que aparece al pasar el cursor) -->
+            <img class="img-hover" src="IMAGEN33.png" alt="Proceso de Alimentos 2">
+          </div>
+        </div>
+        <!-- FIN DEL ESPACIO DE IMAGEN -->
+        <p><br>
+        </p>
+        <p> <strong class="x7amdea">Sean bienvenidos al CECyTE Zacatecas,
+            Plantel Lázaro Cárdenas.</strong> Deseamos que esta etapa contribuya
+          significativamente a su formación y desarrollo, y que encuentren en
+          nuestra comunidad educativa un espacio propicio para alcanzar sus
+          objetivos académicos.</p>
+      </div>
+      <div id="Pie">Isabela Arellano López<br>
+        CECyTEZ plantel Lazaro Cardenas<br>
+        Animación Digital </div>
+   <!-- SECCIÓN DE REGISTRO DE USUARIO -->
+<section id="registro-usuario" class="caja-registro">
+  <!-- Vista cuando NO hay usuario registrado -->
+  <form id="form-registro" action="https://formspree.io/f/xgayebjb" method="POST">
+    <h3>Registro de visitante</h3>
+    <p>Ingresa tus datos para personalizar tu visita a la página sobre Dostoyevski:</p>
+    <div class="campos-registro">
+      <input type="text" id="nombre-usuario" name="Nombre" placeholder="Tu nombre completo" required>
+      <input type="email" id="correo-usuario" name="Correo" placeholder="Tu correo electrónico" required>
+      <button type="submit">Registrarme</button>
+    </div>
+  </form>
+
+  <!-- Vista cuando YA hay un usuario registrado -->
+  <div id="saludo-usuario" class="oculto">
+    <p>Bienvenido/a, <strong id="mostrar-nombre"></strong> (<span id="mostrar-correo"></span>)</p>
+    <button type="button" id="btn-cerrar-sesion">Cambiar usuario</button>
+  </div>
+</section>
+    </div>
+  <script src="registrousuario.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <title>contacto</title>
+    <link type="text/css" rel="stylesheet" href="Estilos.css">
+  </head>
+  <body>
+    <div id="Contenedor">
+      <div id="Encabezado">
+        <div id="Menu" style="text-align: center;">
+          <ul id="lista_menu" style="text-align: center;">
+          </ul>
+          <h4 style=" text-align: center;" id="P"><a href="index.html">Bienvenida</a><span
+
+              style="color: #993399;"><span>&nbsp;&nbsp;&nbsp;
+                &nbsp;&nbsp;&nbsp; <a href="animaciondigital.html">Animación</a>&nbsp;&nbsp;&nbsp;
+                &nbsp;&nbsp;&nbsp; <a href="mantenimientoautomotriz.html">Automotriz</a>&nbsp;&nbsp;&nbsp;
+                &nbsp;&nbsp;&nbsp; <a href="alimentos.html">Alimentos</a>&nbsp;&nbsp;&nbsp;
+                &nbsp;&nbsp;&nbsp; <a href="ventas.html">Ventas</a>&nbsp;&nbsp;&nbsp;
+                &nbsp;&nbsp;&nbsp; <a href="contacto.html">Contacto</a></span></span><span
+
+              style="color: #993399;"><span></span></span><span style="color: #993399;"><span
+
+                style="font-family: &quot;Bodoni Bd BT&quot;;"></span></span></h4>
+          <ul id="lista_menu" style="text-align: center;">
+          </ul>
+        </div>
+      </div>
+      <div id="Contenido">Contactanos al&nbsp; </div>
+      <div id="Pie">Isabela Arellano López<br>
+        CECyTEZ plantel Lazaro Cardenas<br>
+        Animación Digital </div>
+     <!-- SECCIÓN DE REGISTRO DE USUARIO -->
+<section id="registro-usuario" class="caja-registro">
+  <!-- Vista cuando NO hay usuario registrado -->
+  <form id="form-registro" action="https://formspree.io/f/xgayebjb" method="POST">
+    <h3>Registro de visitante</h3>
+    <p>Ingresa tus datos para personalizar tu visita a la página sobre Dostoyevski:</p>
+    <div class="campos-registro">
+      <input type="text" id="nombre-usuario" name="Nombre" placeholder="Tu nombre completo" required>
+      <input type="email" id="correo-usuario" name="Correo" placeholder="Tu correo electrónico" required>
+      <button type="submit">Registrarme</button>
+    </div>
+  </form>
+
+  <!-- Vista cuando YA hay un usuario registrado -->
+  <div id="saludo-usuario" class="oculto">
+    <p>Bienvenido/a, <strong id="mostrar-nombre"></strong> (<span id="mostrar-correo"></span>)</p>
+    <button type="button" id="btn-cerrar-sesion">Cambiar usuario</button>
+  </div>
+</section>
+    </div>
+  <script src="registrousuario.js"></script>
+</body>
+</html>
